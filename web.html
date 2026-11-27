@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Website</title>
+</head>
+<body>
+
+  <header>
+    Header
+  </header>
+  <hr>
+
+  <details>
+    <summary>Menu</summary>
+
+    <details>
+      <summary>آرایه انجمنی</summary>
+<pre>
+&lt;?php
+
+$ages = array('Jack' => 21, 'Estephan' => 24, 'Jordan' => 19);
+echo $ages["Jack"];
+
+?&gt;
+</pre>
+      خروجی: 21
+    </details>
+
+    <details>
+      <summary>آرایه چند بعدی</summary>
+<pre>
+&lt;?php
+
+$Families = array(
+    "Griffin" => array("Peter", "Lois", "Megan"),
+    "Quagmire" => array("Glenn"),
+    "Brown" => array("Cleveland", "Loretta", "Junior")
+);
+
+echo $Families['Griffin'][2];
+
+?&gt;
+</pre>
+      خروجی: Megan
+    </details>
+
+  </details>
+
+  <footer style="position: fixed; bottom: 0; width: 100%;">
+    <hr>
+    Footer
+  </footer>
+  
+
+</body>
+</html>
