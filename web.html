@@ -5,16 +5,73 @@
 </head>
 <body>
 
-  <header>
-    Header
-  </header>
-  <hr>
+    <meta charset="UTF-8">
+    <title>منو</title>
 
-  <details>
-    <summary>Menu</summary>
+    <style>
+        body {
+            margin: 0;
+            font-family: Tahoma;
+            text-align: center;
+        }
+
+        header {
+            background-color: blue;
+            height: 70px;
+        }
+
+        footer {
+            background-color: red;
+            height: 50px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+        main {
+            margin-top: 40px;
+            font-size: 22px;
+        }
+
+        details {
+            margin: 15px auto;
+            width: 60%;
+            text-align: center;
+        }
+
+        summary {
+            cursor: pointer;
+            font-size: 22px;
+            font-weight: bold;
+            padding: 10px;
+        }
+
+        pre {
+            direction: ltr;
+            text-align: left;
+            background-color: #eeeeee;
+            padding: 15px;
+            overflow-x: auto;
+            font-size: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header></header>
+
+<main>
 
     <details>
-      <summary>آرایه انجمنی</summary>
+        <summary>منو</summary>
+
+        <details>
+            <summary>بخش یک</summary>
+
+            <details>
+                <summary>آرایه انجمنی</summary>
+
 <pre>
 &lt;?php
 
@@ -23,11 +80,13 @@ echo $ages["Jack"];
 
 ?&gt;
 </pre>
-      خروجی: 21
-    </details>
 
-    <details>
-      <summary>آرایه چند بعدی</summary>
+                خروجی: 21
+            </details>
+
+            <details>
+                <summary>آرایه چند بعدی</summary>
+
 <pre>
 &lt;?php
 
@@ -41,16 +100,33 @@ echo $Families['Griffin'][2];
 
 ?&gt;
 </pre>
-      خروجی: Megan
+
+                خروجی: Megan
+            </details>
+
+        </details>
+
+        <details>
+            <summary>بخش دو</summary>
+        </details>
+
+        <details>
+            <summary>بخش سه</summary>
+        </details>
+
+        <details>
+            <summary>بخش چهار</summary>
+        </details>
+
+        <details>
+            <summary>بخش پنج</summary>
+        </details>
+
     </details>
 
-  </details>
+</main>
 
-  <footer style="position: fixed; bottom: 0; width: 100%;">
-    <hr>
-    Footer
-  </footer>
-  
+<footer></footer>
 
 </body>
 </html>
